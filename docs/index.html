@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Seed-Coder is ByteDance Seed's open-source family of 8B code models. Explore the model weights, technical report, and evaluation results.">
+  <title>Seed-Coder · ByteDance Seed</title>
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header container">
+    <a class="brand" href="./">
+      <img src="assets/logo.png" alt="" width="32" height="32">
+      <span>Seed-Coder</span>
+    </a>
+    <nav aria-label="Project">
+      <a href="#models">Models</a>
+      <a href="#evaluation">Evaluation</a>
+      <a href="https://github.com/ByteDance-Seed/Seed-Coder">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="main" class="container">
+    <section class="intro" aria-labelledby="title">
+      <div class="intro-copy">
+        <p class="byline">ByteDance Seed</p>
+        <h1 id="title">Seed-Coder</h1>
+        <p class="subtitle">Let the code model curate data for itself.</p>
+        <p class="description">Open-source 8B models for coding, with base, instruct, and reasoning checkpoints. Seed-Coder uses language models to score and filter the code data used for pretraining.</p>
+        <div class="actions">
+          <a class="button primary" href="https://huggingface.co/collections/ByteDance-Seed/seed-coder-680de32c15ead6555c75b0e4">Model collection</a>
+          <a class="button" href="https://arxiv.org/abs/2506.03524">Technical report</a>
+        </div>
+      </div>
+
+      <section class="pipeline" aria-labelledby="pipeline-title">
+        <h2 id="pipeline-title">How Seed-Coder curates its data</h2>
+        <ol>
+          <li><span>Collect</span> GitHub code, commits, and code-related web data</li>
+          <li><span>Curate</span> Score and filter examples with language models</li>
+          <li><span>Pretrain</span> Train Seed-Coder on the selected code data</li>
+        </ol>
+      </section>
+    </section>
+
+    <section id="models" class="section" aria-labelledby="models-title">
+      <div class="section-header">
+        <h2 id="models-title">Model weights</h2>
+        <a href="https://github.com/ByteDance-Seed/Seed-Coder#-quick-start">Quick start on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+      <ul class="models">
+        <li class="model">
+          <div class="model-heading"><h3>Seed-Coder-8B-Base</h3><span class="context">32K context</span></div>
+          <p>Pretrained on the curated code corpus.</p>
+          <a href="https://huggingface.co/ByteDance-Seed/Seed-Coder-8B-Base">Base weights <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="model">
+          <div class="model-heading"><h3>Seed-Coder-8B-Instruct</h3><span class="context">32K context</span></div>
+          <p>Instruction-tuned to follow coding requests.</p>
+          <a href="https://huggingface.co/ByteDance-Seed/Seed-Coder-8B-Instruct">Instruct weights <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="model">
+          <div class="model-heading"><h3>Seed-Coder-8B-Reasoning</h3><span class="context">64K context</span></div>
+          <p>Trained with reinforcement learning for code reasoning.</p>
+          <div class="weight-links">
+            <a href="https://huggingface.co/ByteDance-Seed/Seed-Coder-8B-Reasoning">Reasoning weights <span aria-hidden="true">↗</span></a>
+            <a href="https://huggingface.co/ByteDance-Seed/Seed-Coder-8B-Reasoning-bf16">BF16 weights <span aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="evaluation" class="section" aria-labelledby="evaluation-title">
+      <div class="section-header">
+        <h2 id="evaluation-title">Evaluation</h2>
+        <a href="https://arxiv.org/abs/2506.03524">Full results in the report <span aria-hidden="true">↗</span></a>
+      </div>
+      <figure>
+        <a href="assets/performance.png" aria-label="Open the full-size Seed-Coder benchmark chart">
+          <img src="assets/performance.png" width="2632" height="1214" loading="lazy" alt="Benchmark chart comparing Seed-Coder Instruct and Reasoning with other coding models. Seed-Coder leads the displayed comparison on MHPP, BigCodeBench, FullStack Bench, and SWE-bench Verified.">
+        </a>
+        <figcaption>Seed-Coder Instruct and Reasoning across coding and software engineering benchmarks.</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="container site-footer">
+    <a href="https://seed.bytedance.com/">ByteDance Seed</a>
+    <a href="https://github.com/ByteDance-Seed/Seed-Coder/blob/master/LICENSE">MIT License</a>
+  </footer>
+</body>
+</html>

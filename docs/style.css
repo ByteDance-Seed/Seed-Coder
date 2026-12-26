@@ -1,0 +1,94 @@
+:root {
+  color-scheme: light;
+  --ink: #17132a;
+  --muted: #534d66;
+  --link: #4b2ba5;
+  --line: #e3deed;
+  --lavender: #f4efff;
+  font-family: system-ui, sans-serif;
+  line-height: 1.55;
+  color: var(--ink);
+  background: #fcfbff;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+
+a { color: var(--link); text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid #7451d4; outline-offset: 4px; }
+
+.container { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+.skip-link { position: absolute; top: -8rem; left: 1rem; z-index: 1; background: #fff; padding: 0.75rem; }
+.skip-link:focus { top: 1rem; }
+
+.site-header {
+  min-height: 76px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.brand { display: inline-flex; align-items: center; gap: 0.6rem; color: var(--ink); font-weight: 720; text-decoration: none; }
+.brand img { display: block; }
+nav { display: flex; flex-wrap: wrap; gap: 0.5rem clamp(0.85rem, 2.5vw, 1.8rem); }
+nav a, .site-footer a { color: var(--muted); font-size: 0.925rem; text-decoration: none; }
+nav a:hover, .site-footer a:hover { text-decoration: underline; }
+
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 2rem clamp(2rem, 6vw, 6rem);
+  padding-block: clamp(3rem, 8vw, 6rem);
+}
+
+.byline { color: var(--link); font-weight: 700; font-size: 0.9rem; margin: 0 0 0.6rem; }
+h1, h2, h3, p { margin-top: 0; }
+h1 { font-size: clamp(3.1rem, 8.7vw, 6.5rem); line-height: 0.98; letter-spacing: -0.075em; margin-bottom: 0.85rem; }
+.subtitle { font-size: clamp(1.2rem, 2.7vw, 1.7rem); font-weight: 620; letter-spacing: -0.025em; margin-bottom: 0.65rem; }
+.description { color: var(--muted); max-width: 52ch; margin-bottom: 1.5rem; }
+.actions, .weight-links { display: flex; flex-wrap: wrap; gap: 0.75rem 1rem; }
+.button { padding: 0.65rem 1rem; border: 1px solid #c8bbea; border-radius: 9px; text-decoration: none; font-weight: 650; }
+.button:hover { background: var(--lavender); }
+.button.primary { color: #fff; border-color: var(--link); background: var(--link); }
+.button.primary:hover { background: #3d1f91; }
+
+.pipeline {
+  padding: clamp(1.15rem, 4vw, 2rem);
+  background: linear-gradient(150deg, #f1e8ff, #eef1ff);
+  border: 1px solid #dbd0f4;
+  border-radius: 16px;
+}
+
+.pipeline h2 { font-size: 1.1rem; margin-bottom: 0.8rem; }
+.pipeline ol { margin: 0; padding-inline-start: 1.45rem; }
+.pipeline li { color: var(--muted); padding-inline-start: 0.25rem; }
+.pipeline li + li { margin-top: 0.65rem; }
+.pipeline li::marker, .pipeline li span { color: var(--link); font-weight: 700; }
+.pipeline li span { display: block; }
+
+.section { border-top: 1px solid var(--line); padding-block: 1.75rem 2.4rem; }
+.section-header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.35rem 1rem; margin-bottom: 1rem; }
+.section-header h2 { font-size: clamp(1.45rem, 3vw, 2rem); letter-spacing: -0.045em; margin-bottom: 0; }
+.section-header a, .model a { font-size: 0.9rem; font-weight: 650; }
+.models { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; padding: 0; margin: 0; list-style: none; }
+.model { display: flex; flex-direction: column; padding: 1.15rem; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.model-heading { margin-bottom: 0.6rem; }
+.model h3 { font-size: 1.05rem; overflow-wrap: anywhere; margin-bottom: 0.35rem; }
+.model p { color: var(--muted); font-size: 0.95rem; flex-grow: 1; margin-bottom: 0.9rem; }
+.context { color: var(--link); background: var(--lavender); font-size: 0.77rem; font-weight: 670; border-radius: 6px; padding: 0.2rem 0.45rem; }
+
+figure { margin: 0; border: 1px solid var(--line); border-radius: 12px; background: #fff; padding: clamp(0.65rem, 2.5vw, 1.25rem); }
+figure a { display: block; }
+figure img { display: block; width: 100%; height: auto; }
+figcaption { color: var(--muted); margin-top: 0.6rem; font-size: 0.9rem; }
+.site-footer { border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem; padding-block: 1.1rem 2rem; }
+
+@media (max-width: 740px) {
+  .container { width: calc(100% - 32px); }
+  .intro, .models { grid-template-columns: 1fr; }
+  .site-header { flex-wrap: wrap; padding-block: 0.75rem; }
+}
