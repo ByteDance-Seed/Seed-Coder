@@ -1,7 +1,7 @@
 # <img src="./imgs/logo.png" height="25"> Seed-Coder: Let the Code Model Curate Data for Itself
 
 <p align="center">
-🌐 <a href="https://bytedance-seed.github.io/Seed-Coder/"> Homepage</a>&nbsp&nbsp | &nbsp&nbsp🤗 <a href="https://huggingface.co/collections/ByteDance-Seed/seed-coder-680de32c15ead6555c75b0e4">Hugging Face</a>&nbsp&nbsp | &nbsp&nbsp📄 <a href="https://arxiv.org/abs/2506.03524">arXiv</a>
+🌐 <a href="https://bytedance-seed-coder.github.io/"> Homepage</a>&nbsp&nbsp | &nbsp&nbsp🤗 <a href="https://huggingface.co/collections/ByteDance-Seed/seed-coder-680de32c15ead6555c75b0e4">Hugging Face</a>&nbsp&nbsp | &nbsp&nbsp📄 <a href="https://arxiv.org/abs/2506.03524">arXiv</a>
 </p>
 
 We are thrilled to introduce **Seed-Coder** (previously known as Doubao-Coder), a family of lightweight yet powerful open-source code LLMs comprising base, instruct and reasoning models of 8B size. 
@@ -12,7 +12,7 @@ Seed-Coder represents our initial step towards contributing to the open-source L
 
 ## 📢 News
 
-[2025/05/08]🔥 We release [Seed-Coder](https://bytedance-seed.github.io/Seed-Coder/)!
+[2025/05/08]🔥 We release [Seed-Coder](https://bytedance-seed-coder.github.io)!
 
 [2025/05/14] We found an inconsistent setting of our BigCodeBench evaluation results. We already updated all the results with the aligned BigCodeBench-Completion setting.
 
